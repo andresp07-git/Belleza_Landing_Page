@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce nuestros servicios de belleza y agenda tu cita por WhatsApp.">
+  <title>Diva Bella | Salón de belleza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Diva Bella, inicio">
+      <span class="brand-mark">✿</span>
+      <span><strong>Diva Bella</strong><small>SALÓN DE BELLEZA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a class="nav-cta" href="#reservar">Agendar cita</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">TU MOMENTO, TU BELLEZA</p>
+        <h1>Resalta tu belleza.<br><em>Siéntete increíble.</em></h1>
+        <p class="hero-text">Regálate un momento para ti. Descubre nuestros servicios de belleza y déjate consentir por manos expertas.</p>
+        <a class="button button-primary whatsapp-link" href="#" target="_blank" rel="noopener">Agenda tu cita por WhatsApp <span>↗</span></a>
+        <div class="hero-points">
+          <span>✦ Atención personalizada</span>
+          <span>✦ Profesionales expertas</span>
+        </div>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Mujer con cabello brillante y peinado profesional"></div>
+      <div class="hero-tag"><span>Tu belleza</span><strong>es nuestra pasión</strong></div>
+    </section>
+
+    <section class="section services-section" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow">LO QUE HACEMOS</p>
+        <h2>Nuestros <em>servicios</em></h2>
+        <p>Todo lo que necesitas para sentirte y verte espectacular.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=85" alt="Corte y peinado de cabello" loading="lazy">
+          <div><h3>Corte y peinado</h3><p>Un estilo que resalta lo mejor de ti.</p><span>Desde $45.000</span></div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85" alt="Tratamiento facial" loading="lazy">
+          <div><h3>Tratamientos faciales</h3><p>Cuida tu piel y recupera su luminosidad.</p><span>Desde $60.000</span></div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85" alt="Manicure y uñas" loading="lazy">
+          <div><h3>Manicure y pedicure</h3><p>Detalles que hacen la diferencia.</p><span>Desde $35.000</span></div>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85" alt="Coloración y cuidado del cabello" loading="lazy">
+          <div><h3>Coloración</h3><p>Renueva tu look con un color a tu medida.</p><span>Desde $120.000</span></div>
+        </article>
+      </div>
+      <p class="small-note">*Precios de ejemplo. El salón debe confirmar y actualizar sus tarifas.</p>
+    </section>
+
+    <section class="gallery-section section" id="galeria">
+      <div class="section-heading">
+        <p class="eyebrow">INSPÍRATE</p>
+        <h2>Un vistazo a nuestro <em>trabajo</em></h2>
+        <p>Algunos estilos y resultados que puedes lograr con nosotros.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85" alt="Peinado de salón" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="Diseño de uñas" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85" alt="Interior de salón de belleza" loading="lazy">
+      </div>
+    </section>
+
+    <section class="about-section section" id="nosotros">
+      <div class="about-photo" role="img" aria-label="Espacio acogedor de salón de belleza"></div>
+      <div class="about-copy">
+        <p class="eyebrow">BIENVENIDA A DIVA BELLA</p>
+        <h2>Un espacio para <em>ti</em></h2>
+        <p>Queremos que cada visita sea una experiencia especial. Escuchamos lo que buscas, te asesoramos y cuidamos cada detalle para que salgas feliz con tu nuevo look.</p>
+        <ul><li>Atención cercana y personalizada</li><li>Productos seleccionados</li><li>Un ambiente cómodo y agradable</li></ul>
+        <a class="text-link" href="#reservar">Conócenos y agenda tu visita →</a>
+      </div>
+    </section>
+
+    <section class="booking-section" id="reservar">
+      <div>
+        <p class="eyebrow">ES TU MOMENTO</p>
+        <h2>¿Lista para consentirte?</h2>
+        <p>Cuéntanos qué servicio te interesa y te ayudaremos a encontrar un horario.</p>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <label for="clientName">Tu nombre</label>
+        <input id="clientName" name="clientName" type="text" placeholder="Ej. Laura" required>
+        <label for="service">Servicio que te interesa</label>
+        <select id="service" name="service" required>
+          <option value="">Selecciona un servicio</option>
+          <option>Corte y peinado</option>
+          <option>Tratamiento facial</option>
+          <option>Manicure y pedicure</option>
+          <option>Coloración</option>
+          <option>Otro servicio</option>
+        </select>
+        <label for="preferredDate">Fecha preferida (opcional)</label>
+        <input id="preferredDate" name="preferredDate" type="date">
+        <button class="button button-primary" type="submit">Solicitar cita por WhatsApp ↗</button>
+        <p class="form-note">Se abrirá WhatsApp con tu solicitud lista para enviar.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">✿</span><span><strong>Diva Bella</strong><small>SALÓN DE BELLEZA</small></span></a>
+    <div class="footer-info"><strong>Visítanos</strong><span>Cra. 00 #00-00, Tumaco, Nariño</span><span>Lun. a sáb. · 9:00 a. m. – 7:00 p. m.</span></div>
+    <div class="footer-info"><strong>Contacto</strong><span>WhatsApp: +57 300 123 4567</span><span>Instagram: @divabella</span></div>
+    <p class="copyright">© <span id="year"></span> Diva Bella. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="floating-whatsapp whatsapp-link" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">☏</a>
+</body>
+</html>
