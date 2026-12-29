@@ -93,8 +93,15 @@ h1 em, h2 em { color: #f15b9a; }
   .nav .nav-cta { text-align: center; }
   .hero { grid-template-columns: 1fr; }
   .hero-copy { padding: 65px 7% 45px; }
-  .hero-photo { min-height: 330px; background-image: url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=85"); }
-  .hero-tag { right: 7%; bottom: 20px; }
+  .hero-photo {
+  width: 100%;
+  min-height: 0;
+  height: clamp(280px, 90vw, 430px);
+  background-size: cover;
+  background-position: center 25%;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=85");
+}
   .section { padding: 60px 6%; }
   .service-grid { gap: 12px; }
   .service-card img { height: 135px; }
